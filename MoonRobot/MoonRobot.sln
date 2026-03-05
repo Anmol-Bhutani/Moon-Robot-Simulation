@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.002.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MoonRobot", "MoonRobot.csproj", "{66B093F5-8012-4FFB-9E63-86CA32368E36}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{66B093F5-8012-4FFB-9E63-86CA32368E36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66B093F5-8012-4FFB-9E63-86CA32368E36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66B093F5-8012-4FFB-9E63-86CA32368E36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66B093F5-8012-4FFB-9E63-86CA32368E36}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E31E1EE8-A926-4081-8996-9398ADEBA321}
+	EndGlobalSection
+EndGlobal

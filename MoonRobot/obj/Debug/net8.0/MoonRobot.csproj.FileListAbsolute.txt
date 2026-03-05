@@ -1,0 +1,14 @@
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/bin/Debug/net8.0/MoonRobot
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/bin/Debug/net8.0/MoonRobot.deps.json
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/bin/Debug/net8.0/MoonRobot.runtimeconfig.json
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/bin/Debug/net8.0/MoonRobot.dll
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/bin/Debug/net8.0/MoonRobot.pdb
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/obj/Debug/net8.0/MoonRobot.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/obj/Debug/net8.0/MoonRobot.AssemblyInfoInputs.cache
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/obj/Debug/net8.0/MoonRobot.AssemblyInfo.cs
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/obj/Debug/net8.0/MoonRobot.csproj.CoreCompileInputs.cache
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/obj/Debug/net8.0/MoonRobot.dll
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/obj/Debug/net8.0/refint/MoonRobot.dll
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/obj/Debug/net8.0/MoonRobot.pdb
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/obj/Debug/net8.0/MoonRobot.genruntimeconfig.cache
+/Users/anmolbhutani/Documents/4th SEM/SIT331/1.1P/MoonRobot/obj/Debug/net8.0/ref/MoonRobot.dll
